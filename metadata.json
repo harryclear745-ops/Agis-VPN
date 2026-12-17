@@ -1,0 +1,6 @@
+{
+  "name": "AegisVPN",
+  "description": "WireGuard VPN client with automated Cloudflare WARP provisioning, custom profile import, split tunneling, and live IP verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

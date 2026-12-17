@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AegisVPN</string>
+    <!-- Replace with your production AdMob App ID from AdMob Console before Play Store release -->
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <!-- Replace with your production AdMob Rewarded Ad Unit ID before release -->
+    <string name="admob_rewarded_ad_unit_id">ca-app-pub-3940256099942544/5224354917</string>
+</resources>
